@@ -19,18 +19,20 @@
 
 ## ✨ About
 
-A lightweight, dependency-free personal website built with plain HTML (and inline CSS/JS). It is automatically deployed to **GitHub Pages** via a GitHub Actions workflow on every push.
+A lightweight, dependency-free personal website built with plain HTML (and inline CSS/JS). It is served by **GitHub Pages** from the `gh-pages` branch.
 
 ## 🛠️ Tech Stack
 
-`HTML` · `CSS` · `JavaScript` · `GitHub Actions` · `GitHub Pages`
+`HTML` · `CSS` · `JavaScript` · `GitHub Pages`
 
 ## 📁 Project Structure
 
 ```
 portfolio/
 ├── index.html              # The complete single-page site
-└── .github/workflows/      # GitHub Pages deployment workflow
+├── 404.html                # Custom "page not found" page
+├── Nihat-Garibli-CV.pdf    # CV behind the "Download CV" button
+└── .github/workflows/      # Unused Actions deploy workflow (see Deployment)
 ```
 
 ## 🚀 Run Locally
@@ -46,7 +48,9 @@ start index.html      # Windows
 
 ## 🌍 Deployment
 
-Pushes to the default branch trigger the GitHub Actions workflow, which publishes the site to GitHub Pages. Make sure **Settings → Pages** is set to deploy from GitHub Actions.
+The live site is published from the **`gh-pages`** branch (**Settings → Pages → Deploy from a branch**). To update it, push the changes to `gh-pages`; a push to `main` does not change the live site.
+
+The `deploy-pages.yml` workflow on `main` targets the GitHub Actions deploy method, which this repository does not use, so its runs fail and can be ignored.
 
 ---
 
