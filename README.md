@@ -31,8 +31,7 @@ A lightweight, dependency-free personal website built with plain HTML (and inlin
 portfolio/
 ├── index.html              # The complete single-page site
 ├── 404.html                # Custom "page not found" page
-├── Nihat-Garibli-CV.pdf    # CV behind the "Download CV" button
-└── .github/workflows/      # Unused Actions deploy workflow (see Deployment)
+└── Nihat-Garibli-CV.pdf    # CV behind the "Download CV" button
 ```
 
 ## 🚀 Run Locally
@@ -49,8 +48,6 @@ start index.html      # Windows
 ## 🌍 Deployment
 
 The live site is published from the **`gh-pages`** branch (**Settings → Pages → Deploy from a branch**). To update it, push the changes to `gh-pages`; a push to `main` does not change the live site.
-
-The `deploy-pages.yml` workflow on `main` targets the GitHub Actions deploy method, which this repository does not use, so its runs fail and can be ignored.
 
 ---
 
