@@ -147,8 +147,9 @@ h1,h2,h3,h4 { text-wrap: balance; line-height: 1.15; }
 .mobile-menu.open { transform: translateY(0); opacity: 1; pointer-events: auto; }
 .mobile-menu a { font-family: var(--font-mono); font-size: var(--text-sm); color: var(--color-text-muted); padding: var(--space-3) var(--space-2); border-radius: var(--radius-sm); }
 .mobile-menu a:hover, .mobile-menu a.active { color: var(--color-primary); background: var(--color-primary-glow); }
-@media (min-width: 769px) { .mobile-menu { display: none; } }
-@media (max-width: 768px) {
+.nav-logo, .nav-cta { white-space: nowrap; }
+@media (min-width: 1281px) { .mobile-menu { display: none; } }
+@media (max-width: 1280px) {
   .nav-links { display: none; }
   .nav { padding: 0 var(--space-4); }
   .nav-cta { display: none; }
@@ -648,7 +649,7 @@ footer span { color: var(--color-primary); }
           My current work covers <strong>computer vision</strong> (recovering origami crease patterns from images, released as an SSRN preprint and a Zenodo package), <strong>LLM evaluation for low-resource languages</strong> (AZ-Eval, an open Azerbaijani-English benchmark) and <strong>applied NLP</strong> (multilingual support-ticket routing with XLM-RoBERTa).
         </p>
         <p>
-          I've competed at <strong>ICPC Azerbaijan Regionals</strong>, placed at Robotex Eurasia & Turkey Championships, and earned recognition from the Rector of Baku State University. I believe rigorous mathematical thinking is the foundation of trustworthy AI.
+          I've competed at the <strong>ICPC Northern Eurasia Finals</strong> and Azerbaijan Regionals, placed at Robotex Eurasia & Turkey Championships, and earned recognition from the Rector of Baku State University. I believe rigorous mathematical thinking is the foundation of trustworthy AI.
         </p>
         <p>
           I've participated in multiple hackathons and innovation competitions, including the <strong>Viveka Creation Program</strong> by Pasha Holding and the Innovation Agency, and pitched projects at <strong>FICS 2024</strong>. I'm passionate about translating research into practical, impactful solutions.
@@ -765,6 +766,7 @@ footer span { color: var(--color-primary); }
           <li>Coaching students through a 20-week competitive programming program in C++: STL, binary search, greedy, bitmasks, dynamic programming, graphs and more</li>
           <li>Authored full lecture handouts with worked problems for every topic</li>
           <li>Organize training contests on Vjudge and HackerRank, including a BSU simulation of the ICPC Azerbaijan Regional Final</li>
+          <li>Co-coached two BSU teams in the 2026 season: Third Award and Honors at the Azerbaijan Regional Contest, and Honorable Mention for both teams at the Northern Eurasia Finals</li>
         </ul>
       </div>
 
@@ -953,6 +955,16 @@ footer span { color: var(--color-primary); }
 
       <article class="project-card fade-in">
         <div class="project-head">
+          <h3 class="project-name">statscrutiny</h3>
+          <span class="project-lang">Python</span>
+        </div>
+        <p class="project-desc">Conservative consistency checks for reported statistics: p-values, GRIM/GRIMMER, percentages, sample sizes, confidence intervals and 2×2 tables. On PyPI, with a version that runs in the browser.</p>
+        <div class="project-meta"><span>📏 Research Integrity</span><span>📦 PyPI</span></div>
+        <a href="https://github.com/nihatgaribli/statscrutiny" target="_blank" rel="noopener noreferrer" class="project-link">View repository →</a>
+      </article>
+
+      <article class="project-card fade-in">
+        <div class="project-head">
           <h3 class="project-name">Soccer Tactical Analysis</h3>
           <span class="project-lang">Python</span>
         </div>
@@ -1101,8 +1113,8 @@ footer span { color: var(--color-primary); }
       <div class="award-card fade-in">
         <div class="award-medal">🏆</div>
         <div>
-          <div class="award-title">ICPC Azerbaijan Winner</div>
-          <div class="award-body">Winner of Qualification Stage & Regional Contest, Azerbaijan</div>
+          <div class="award-title">ICPC 2025 · Northern Eurasia Finalist</div>
+          <div class="award-body">Honorable Mention at the Northern Eurasia Finals (team BSU 1) · Third Award at the Azerbaijan Regional Contest · Second Award at the Qualification</div>
         </div>
       </div>
       <div class="award-card fade-in">
